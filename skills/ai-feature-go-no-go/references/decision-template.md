@@ -11,9 +11,27 @@ Rationale, confidence and limitations. Human approval required.
 |---|---|---|---|
 
 ## Gates
-| Gate | Agreed threshold | Observed result and uncertainty | Pass/fail/unknown | Owner |
+Set and approve thresholds before reviewing results. Record the metric definition, cohort/window and owner; label a missing or unapproved threshold or result **unknown/unapproved**, not pass. For P95 latency, define the end-to-end response boundary, traffic conditions and measurement window. For cost per successful task, define successful task, included cost components (for example model, retrieval and tool costs), cohort and denominator; use the same scope when comparing options.
+
+| Gate | Agreed threshold / approval | Observed result, cohort and uncertainty | Pass/fail/unknown | Owner |
 |---|---|---|---|---|
-Include value, task success, severe failures, important slices, permissions, fallback, privacy/security, monitoring/rollback; add cost and latency as appropriate.
+| User value / baseline | [ ] | [ ] | [ ] | [ ] |
+| Primary task success / quality | [ ] | [ ] | [ ] | [ ] |
+| Severe or critical failures | [ ] | [ ] | [ ] | [ ] |
+| Important user segments | [ ] | [ ] | [ ] | [ ] |
+| Tool/action permissions | [ ] | [ ] | [ ] | [ ] |
+| Failure fallback / handoff | [ ] | [ ] | [ ] | [ ] |
+| Privacy and security checks | [ ] | [ ] | [ ] | [ ] |
+| P95 end-to-end response latency | [ ] | [ ] | [ ] | [ ] |
+| Cost per successful task | [ ] | [ ] | [ ] | [ ] |
+| Production monitoring + rollback | [ ] | [ ] | [ ] | [ ] |
+
+## Quality versus cost trade-off
+Compare options on the same representative cohort and task-success definition. Include quality, P95 latency and cost per successful task, with sample size/uncertainty and relevant slices. Explain which option best meets the agreed quality and operational gates; do not treat lower cost as a win if quality, safety or slice gates fail.
+
+| Option / version | Quality result and uncertainty | P95 latency and threshold | Cost per successful task and threshold | Trade-off / gate impact |
+|---|---|---|---|---|
+| [ ] | [ ] | [ ] | [ ] | [ ] |
 
 ## Worst-output review
 | ID | Expected vs observed | Failure category | Severity | Slice | Detectability/recovery | Mitigation/test | Disposition |
